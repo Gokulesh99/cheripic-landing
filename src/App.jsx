@@ -7,6 +7,7 @@ import Home from '@pages/Home';
 const Legal = lazy(() => import('@pages/Legal'));
 const DeleteAccount = lazy(() => import('@pages/DeleteAccount'));
 const Policy = lazy(() => import('@pages/Policy'));
+const Referral = lazy(() => import('@pages/Referral'));
 
 /**
  * Standalone policy pages, keyed by route -> policies.js entry. Checked
@@ -58,6 +59,14 @@ export default function App() {
     return (
       <Suspense fallback={null}>
         <Legal focus="privacy" />
+      </Suspense>
+    );
+
+  // Invite & Earn share links from the app: #/r/<CODE> (and a code-less #/referrals).
+  if (route === '/referrals' || route === '/r' || route.startsWith('/r/'))
+    return (
+      <Suspense fallback={null}>
+        <Referral code={route.startsWith('/r/') ? decodeURIComponent(route.slice(3)) : ''} />
       </Suspense>
     );
 

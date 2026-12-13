@@ -1,0 +1,223 @@
+.page {
+  position: relative;
+  padding-top: clamp(104px, 14vw, 132px);
+  padding-bottom: var(--section-y);
+  background:
+    radial-gradient(ellipse 70% 45% at 50% -10%, rgba(109, 40, 217, 0.45), transparent 62%),
+    radial-gradient(ellipse 50% 35% at 90% 8%, rgba(255, 77, 141, 0.16), transparent 62%),
+    var(--bg);
+}
+
+.wrap {
+  max-width: 620px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--lav-light);
+  margin-bottom: 14px;
+}
+
+.title {
+  font-size: var(--fs-h1);
+  color: var(--white);
+  margin-bottom: 14px;
+}
+
+.subtitle {
+  font-size: var(--fs-lead);
+  color: var(--muted);
+  margin: 0 auto 30px;
+  max-width: 48ch;
+}
+
+/* ---- Code card --------------------------------------------------- */
+
+.codeCard {
+  display: grid;
+  gap: 10px;
+  padding: 22px 22px 18px;
+  margin-bottom: 28px;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--card-border);
+  background: var(--grad-node), var(--panel);
+  box-shadow: var(--shadow-panel);
+}
+
+.codeLabel {
+  font-size: var(--fs-xs);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.codeRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.code {
+  font-family: var(--font-body);
+  font-size: clamp(28px, 6vw, 40px);
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: var(--white);
+  user-select: all;
+}
+
+.copy {
+  padding: 9px 16px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--lav-light);
+  background: rgba(247, 243, 252, 0.06);
+  color: var(--white);
+  font: 600 var(--fs-sm) var(--font-body);
+  cursor: pointer;
+  transition: background var(--t-fast) var(--ease);
+}
+
+.copy:hover {
+  background: rgba(247, 243, 252, 0.14);
+}
+
+.codeHint {
+  font-size: var(--fs-sm);
+  color: var(--muted);
+}
+
+/* ---- Store buttons ----------------------------------------------- */
+
+.stores {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 38px;
+}
+
+.store {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 200px;
+  padding: 11px 20px;
+  border-radius: var(--r-md);
+  background: var(--white);
+  color: #120a22;
+  text-align: left;
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 1.1;
+  box-shadow: var(--shadow-cta);
+  transition: transform var(--t-fast) var(--ease);
+}
+
+.store small {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.store:hover {
+  transform: translateY(-2px);
+}
+
+.storeSoon {
+  opacity: 0.55;
+  box-shadow: none;
+  cursor: default;
+}
+
+.storeSoon:hover {
+  transform: none;
+}
+
+/* ---- Steps + pillars ---------------------------------------------- */
+
+.steps {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  padding: 0;
+  margin: 0 0 30px;
+  text-align: left;
+}
+
+.step {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 14px 16px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--hairline);
+  background: rgba(247, 243, 252, 0.03);
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+
+.step strong {
+  display: block;
+  color: var(--white);
+  font-size: 15.5px;
+  margin-bottom: 2px;
+}
+
+.stepNum {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--grad-cta);
+  color: var(--white);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.pillars {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 0 0 28px;
+}
+
+.pillars li {
+  padding: 6px 14px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--card-border);
+  color: var(--lav-light);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.fine {
+  font-size: var(--fs-xs);
+  color: var(--muted-dim);
+  line-height: 1.6;
+}
+
+.fine a {
+  color: var(--muted);
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .store {
+    min-width: 0;
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+}

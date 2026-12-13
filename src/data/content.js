@@ -27,6 +27,29 @@ export const site = {
   operator: 'CheriPic is operated by Cave Xpert Inc., a Delaware-incorporated company.',
 };
 
+/**
+ * Referral landing page (#/r/<CODE>) — the link members share from the app's
+ * Invite & Earn screen. appStoreUrl: paste the App Store link once the iOS app
+ * is live (until then the button shows "Coming soon").
+ */
+export const referral = {
+  title: 'Join CheriPic',
+  eyebrow: 'Invite & Earn',
+  invitedEyebrow: 'A friend invited you',
+  subtitle: 'Build meaningful connections with clarity, safety and purpose. Download the app to get started — it’s free to join.',
+  codeLabel: 'Your friend’s referral code',
+  codeHint: 'Enter this code in the app when it asks “Have a referral code?” — right after you sign in with your email.',
+  appStoreUrl: '',
+  playStoreUrl: 'https://play.google.com/store/apps/details?id=com.cheripic.app',
+  steps: [
+    { title: 'Download CheriPic', body: 'Get the app from the App Store or Google Play.' },
+    { title: 'Sign in with your email', body: 'We send you a one-time code — no password needed.' },
+    { title: 'Enter the referral code', body: 'Type your friend’s code on “Have a referral code?”, then finish your profile.' },
+  ],
+  pillars: ['Verified members', 'Purposeful connections', 'Personal growth'],
+  fine: 'For adults aged 21 and over. Referral codes can only be added while creating a new account.',
+};
+
 /** Footer policy links, in display order. Every page opens without signing in. */
 export const footerLinks = [
   { label: 'Terms of Service', href: site.termsUrl },
